@@ -81,12 +81,12 @@ Software engineer (National Engineering Diploma, ISSAT Sousse, 2026) working on 
 
 ### Spring Boot Idempotency Starter
 
-<img src="https://img.shields.io/badge/Downloads-3%2C400%2B-22C55E?style=for-the-badge" alt="3,400+ downloads" />
-<img src="https://img.shields.io/badge/Organizations-92-3B82F6?style=for-the-badge" alt="92 organizations" />
+<img src="https://img.shields.io/badge/Downloads-4%2C500%2B-22C55E?style=for-the-badge" alt="4,500+ downloads" />
+<img src="https://img.shields.io/badge/Organizations-110%2B-3B82F6?style=for-the-badge" alt="110+ organizations" />
 <img src="https://img.shields.io/badge/Maven%20Central-published-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven Central" />
 
 `io.github.benhendayoussef` · Oracle support added in v1.1 with a first external contribution<br/>
-<sub>Figures from October 2026</sub>
+<sub>Figures from December 2026</sub>
 
 [**Maven Central**](https://central.sonatype.com/namespace/io.github.benhendayoussef) · [**Read the article on Foojay**](https://foojay.io/today/idempotent-spring-boot-1-1/)
 
